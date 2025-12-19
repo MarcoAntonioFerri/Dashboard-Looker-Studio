@@ -10,6 +10,8 @@ Este dashboard foi desenvolvido para atender a uma demanda real de um cliente da
 
 Link para o Dashboard: https://lookerstudio.google.com/reporting/34c8b3d1-99c5-4c92-bc01-8513ac662e93
 
+![Preview do Dashboard](imagem_dash.png)
+
 > **⚠️ Observação:** Para a inclusão deste projeto no portfólio, todos os dados sensíveis do cliente foram devidamente anonimizados e substituídos por valores fictícios para garantir a privacidade e evitar o vazamento de informações confidenciais. Além disso, foi limitado o período das informações, o dashboard abrange da data 01 de Janeiro de 2025 até 13 de Dezembro de 2025.
 
 ## 🎯 Objetivos Principais
